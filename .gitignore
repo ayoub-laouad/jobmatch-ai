@@ -1,0 +1,30 @@
+# Secrets et données locales (ne jamais publier)
+.env
+*.env.local
+!.env.example
+backend/.secret_key
+*.db
+*.db-journal
+*.sqlite3
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Node
+node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# Archives et divers
+*.tar.gz
+*.zip
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

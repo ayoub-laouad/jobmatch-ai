@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header>
+    <img src="icons/icon32.png" alt="" width="20" height="20" />
+    <strong>JobMatch</strong>
+    <button id="logout" class="link" hidden>Se déconnecter</button>
+  </header>
+
+  <section id="login" hidden>
+    <p class="muted">Connecte-toi avec ton compte JobMatch. L'application doit être lancée sur ce PC.</p>
+    <form id="login-form">
+      <label>E-mail <input name="email" type="email" required autocomplete="email" /></label>
+      <label>Mot de passe <input name="password" type="password" required autocomplete="current-password" /></label>
+      <button type="submit" class="primary">Se connecter</button>
+    </form>
+  </section>
+
+  <section id="main" hidden>
+    <p id="hello" class="muted"></p>
+    <label>Dossier à utiliser
+      <select id="application"></select>
+    </label>
+    <p id="match-hint" class="hint" hidden></p>
+    <button id="fill" class="primary">Pré-remplir le formulaire de cette page</button>
+    <div id="report" hidden></div>
+    <button id="sent" class="secondary" hidden>J'ai envoyé ma candidature</button>
+    <p class="muted small">L'extension ne clique jamais sur « Envoyer » : tu vérifies chaque champ puis tu envoies toi-même.</p>
+  </section>
+
+  <p id="error" role="alert" hidden></p>
+
+  <details>
+    <summary>Réglages</summary>
+    <label>Adresse de l'API <input id="api-url" type="url" /></label>
+  </details>
+  <script src="popup.js"></script>
+</body>
+</html>

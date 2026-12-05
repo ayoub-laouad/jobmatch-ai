@@ -1,0 +1,1865 @@
+[
+ {
+  "name": "Python",
+  "category": "technical",
+  "aliases": [
+   "python3"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Java",
+  "category": "technical",
+  "aliases": [
+   "java ee",
+   "jakarta ee",
+   "j2ee"
+  ],
+  "implies": []
+ },
+ {
+  "name": "JavaScript",
+  "category": "technical",
+  "aliases": [
+   "js",
+   "ecmascript",
+   "es6"
+  ],
+  "implies": []
+ },
+ {
+  "name": "TypeScript",
+  "category": "technical",
+  "aliases": [
+   "ts"
+  ],
+  "implies": []
+ },
+ {
+  "name": "C",
+  "category": "technical",
+  "aliases": [
+   "langage c",
+   "c language",
+   "programmation c"
+  ],
+  "implies": []
+ },
+ {
+  "name": "C++",
+  "category": "technical",
+  "aliases": [
+   "cpp",
+   "c plus plus"
+  ],
+  "implies": []
+ },
+ {
+  "name": "C#",
+  "category": "technical",
+  "aliases": [
+   "csharp",
+   "c sharp"
+  ],
+  "implies": [
+   ".NET"
+  ]
+ },
+ {
+  "name": "Go",
+  "category": "technical",
+  "aliases": [
+   "golang",
+   "langage go"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Rust",
+  "category": "technical",
+  "aliases": [],
+  "implies": []
+ },
+ {
+  "name": "PHP",
+  "category": "technical",
+  "aliases": [],
+  "implies": []
+ },
+ {
+  "name": "Ruby",
+  "category": "technical",
+  "aliases": [],
+  "implies": []
+ },
+ {
+  "name": "Kotlin",
+  "category": "technical",
+  "aliases": [],
+  "implies": []
+ },
+ {
+  "name": "Swift",
+  "category": "technical",
+  "aliases": [],
+  "implies": []
+ },
+ {
+  "name": "Scala",
+  "category": "technical",
+  "aliases": [],
+  "implies": []
+ },
+ {
+  "name": "R",
+  "category": "technical",
+  "aliases": [
+   "langage r",
+   "r programming",
+   "rstudio",
+   "r studio"
+  ],
+  "implies": []
+ },
+ {
+  "name": "MATLAB",
+  "category": "technical",
+  "aliases": [],
+  "implies": []
+ },
+ {
+  "name": "Dart",
+  "category": "technical",
+  "aliases": [],
+  "implies": []
+ },
+ {
+  "name": "Bash",
+  "category": "technical",
+  "aliases": [
+   "shell",
+   "shell scripting",
+   "scripts shell"
+  ],
+  "implies": [
+   "Linux"
+  ]
+ },
+ {
+  "name": "PowerShell",
+  "category": "technical",
+  "aliases": [],
+  "implies": []
+ },
+ {
+  "name": "SQL",
+  "category": "technical",
+  "aliases": [
+   "requêtes sql",
+   "sql queries"
+  ],
+  "implies": []
+ },
+ {
+  "name": "NoSQL",
+  "category": "technical",
+  "aliases": [],
+  "implies": []
+ },
+ {
+  "name": "HTML",
+  "category": "technical",
+  "aliases": [
+   "html5"
+  ],
+  "implies": []
+ },
+ {
+  "name": "CSS",
+  "category": "technical",
+  "aliases": [
+   "css3"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Sass",
+  "category": "technical",
+  "aliases": [
+   "scss"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Tailwind CSS",
+  "category": "technical",
+  "aliases": [
+   "tailwind",
+   "tailwindcss"
+  ],
+  "implies": [
+   "CSS"
+  ]
+ },
+ {
+  "name": "Bootstrap",
+  "category": "technical",
+  "aliases": [],
+  "implies": [
+   "CSS"
+  ]
+ },
+ {
+  "name": "React",
+  "category": "technical",
+  "aliases": [
+   "react.js",
+   "reactjs"
+  ],
+  "implies": [
+   "JavaScript"
+  ]
+ },
+ {
+  "name": "Next.js",
+  "category": "technical",
+  "aliases": [
+   "nextjs",
+   "next js"
+  ],
+  "implies": [
+   "React",
+   "JavaScript"
+  ]
+ },
+ {
+  "name": "Vue.js",
+  "category": "technical",
+  "aliases": [
+   "vue",
+   "vuejs",
+   "vue js"
+  ],
+  "implies": [
+   "JavaScript"
+  ]
+ },
+ {
+  "name": "Nuxt",
+  "category": "technical",
+  "aliases": [
+   "nuxt.js",
+   "nuxtjs"
+  ],
+  "implies": [
+   "Vue.js"
+  ]
+ },
+ {
+  "name": "Angular",
+  "category": "technical",
+  "aliases": [
+   "angularjs",
+   "angular js"
+  ],
+  "implies": [
+   "TypeScript"
+  ]
+ },
+ {
+  "name": "Svelte",
+  "category": "technical",
+  "aliases": [
+   "sveltekit"
+  ],
+  "implies": [
+   "JavaScript"
+  ]
+ },
+ {
+  "name": "Redux",
+  "category": "technical",
+  "aliases": [
+   "redux toolkit"
+  ],
+  "implies": [
+   "React"
+  ]
+ },
+ {
+  "name": "jQuery",
+  "category": "technical",
+  "aliases": [],
+  "implies": [
+   "JavaScript"
+  ]
+ },
+ {
+  "name": "Node.js",
+  "category": "technical",
+  "aliases": [
+   "node",
+   "nodejs",
+   "node js"
+  ],
+  "implies": [
+   "JavaScript"
+  ]
+ },
+ {
+  "name": "Express.js",
+  "category": "technical",
+  "aliases": [
+   "expressjs",
+   "express js"
+  ],
+  "implies": [
+   "Node.js"
+  ]
+ },
+ {
+  "name": "NestJS",
+  "category": "technical",
+  "aliases": [
+   "nest.js",
+   "nest js"
+  ],
+  "implies": [
+   "Node.js",
+   "TypeScript"
+  ]
+ },
+ {
+  "name": "Django",
+  "category": "technical",
+  "aliases": [
+   "django rest framework",
+   "drf"
+  ],
+  "implies": [
+   "Python"
+  ]
+ },
+ {
+  "name": "Flask",
+  "category": "technical",
+  "aliases": [],
+  "implies": [
+   "Python"
+  ]
+ },
+ {
+  "name": "FastAPI",
+  "category": "technical",
+  "aliases": [
+   "fast api"
+  ],
+  "implies": [
+   "Python"
+  ]
+ },
+ {
+  "name": "Spring",
+  "category": "technical",
+  "aliases": [
+   "spring boot",
+   "springboot",
+   "spring framework"
+  ],
+  "implies": [
+   "Java"
+  ]
+ },
+ {
+  "name": "Hibernate",
+  "category": "technical",
+  "aliases": [
+   "jpa"
+  ],
+  "implies": [
+   "Java"
+  ]
+ },
+ {
+  "name": "Laravel",
+  "category": "technical",
+  "aliases": [],
+  "implies": [
+   "PHP"
+  ]
+ },
+ {
+  "name": "Symfony",
+  "category": "technical",
+  "aliases": [],
+  "implies": [
+   "PHP"
+  ]
+ },
+ {
+  "name": "Ruby on Rails",
+  "category": "technical",
+  "aliases": [
+   "rails",
+   "ror"
+  ],
+  "implies": [
+   "Ruby"
+  ]
+ },
+ {
+  "name": ".NET",
+  "category": "technical",
+  "aliases": [
+   "dotnet",
+   ".net core",
+   "asp.net",
+   "asp.net core"
+  ],
+  "implies": [
+   "C#"
+  ]
+ },
+ {
+  "name": "React Native",
+  "category": "technical",
+  "aliases": [
+   "react-native"
+  ],
+  "implies": [
+   "React"
+  ]
+ },
+ {
+  "name": "Flutter",
+  "category": "technical",
+  "aliases": [],
+  "implies": [
+   "Dart"
+  ]
+ },
+ {
+  "name": "Android",
+  "category": "technical",
+  "aliases": [
+   "android sdk",
+   "développement android"
+  ],
+  "implies": [
+   "Kotlin"
+  ]
+ },
+ {
+  "name": "iOS",
+  "category": "technical",
+  "aliases": [
+   "développement ios",
+   "swiftui"
+  ],
+  "implies": [
+   "Swift"
+  ]
+ },
+ {
+  "name": "GraphQL",
+  "category": "technical",
+  "aliases": [],
+  "implies": []
+ },
+ {
+  "name": "REST API",
+  "category": "technical",
+  "aliases": [
+   "api rest",
+   "rest api",
+   "restful",
+   "api restful",
+   "web services",
+   "services web"
+  ],
+  "implies": []
+ },
+ {
+  "name": "gRPC",
+  "category": "technical",
+  "aliases": [],
+  "implies": []
+ },
+ {
+  "name": "Microservices",
+  "category": "technical",
+  "aliases": [
+   "microservice",
+   "architecture microservices"
+  ],
+  "implies": []
+ },
+ {
+  "name": "PostgreSQL",
+  "category": "technical",
+  "aliases": [
+   "postgres",
+   "postgre sql"
+  ],
+  "implies": []
+ },
+ {
+  "name": "MySQL",
+  "category": "technical",
+  "aliases": [
+   "mariadb"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Oracle Database",
+  "category": "technical",
+  "aliases": [
+   "oracle db",
+   "oracle",
+   "pl/sql",
+   "plsql"
+  ],
+  "implies": [
+   "SQL"
+  ]
+ },
+ {
+  "name": "SQL Server",
+  "category": "technical",
+  "aliases": [
+   "microsoft sql server",
+   "mssql",
+   "t-sql",
+   "tsql"
+  ],
+  "implies": [
+   "SQL"
+  ]
+ },
+ {
+  "name": "SQLite",
+  "category": "technical",
+  "aliases": [],
+  "implies": []
+ },
+ {
+  "name": "MongoDB",
+  "category": "technical",
+  "aliases": [
+   "mongo"
+  ],
+  "implies": [
+   "NoSQL"
+  ]
+ },
+ {
+  "name": "Redis",
+  "category": "technical",
+  "aliases": [],
+  "implies": []
+ },
+ {
+  "name": "Elasticsearch",
+  "category": "technical",
+  "aliases": [
+   "elastic search",
+   "elk",
+   "elastic stack"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Cassandra",
+  "category": "technical",
+  "aliases": [],
+  "implies": [
+   "NoSQL"
+  ]
+ },
+ {
+  "name": "Firebase",
+  "category": "technical",
+  "aliases": [],
+  "implies": []
+ },
+ {
+  "name": "Supabase",
+  "category": "technical",
+  "aliases": [],
+  "implies": [
+   "PostgreSQL"
+  ]
+ },
+ {
+  "name": "Docker",
+  "category": "technical",
+  "aliases": [
+   "conteneurisation",
+   "containerization",
+   "containers",
+   "conteneurs"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Kubernetes",
+  "category": "technical",
+  "aliases": [
+   "k8s"
+  ],
+  "implies": [
+   "Docker"
+  ]
+ },
+ {
+  "name": "Helm",
+  "category": "technical",
+  "aliases": [],
+  "implies": [
+   "Kubernetes"
+  ]
+ },
+ {
+  "name": "Terraform",
+  "category": "technical",
+  "aliases": [
+   "infrastructure as code",
+   "iac"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Ansible",
+  "category": "technical",
+  "aliases": [],
+  "implies": []
+ },
+ {
+  "name": "Jenkins",
+  "category": "technical",
+  "aliases": [],
+  "implies": [
+   "CI/CD"
+  ]
+ },
+ {
+  "name": "GitLab CI",
+  "category": "technical",
+  "aliases": [
+   "gitlab-ci"
+  ],
+  "implies": [
+   "CI/CD",
+   "Git"
+  ]
+ },
+ {
+  "name": "GitHub Actions",
+  "category": "technical",
+  "aliases": [],
+  "implies": [
+   "CI/CD",
+   "Git"
+  ]
+ },
+ {
+  "name": "CI/CD",
+  "category": "technical",
+  "aliases": [
+   "ci cd",
+   "intégration continue",
+   "continuous integration",
+   "déploiement continu",
+   "continuous delivery",
+   "continuous deployment"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Git",
+  "category": "technical",
+  "aliases": [
+   "github",
+   "gitlab",
+   "bitbucket",
+   "gestion de versions",
+   "version control"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Linux",
+  "category": "technical",
+  "aliases": [
+   "unix",
+   "ubuntu",
+   "debian",
+   "centos",
+   "red hat",
+   "rhel"
+  ],
+  "implies": []
+ },
+ {
+  "name": "AWS",
+  "category": "technical",
+  "aliases": [
+   "amazon web services",
+   "ec2",
+   "s3",
+   "lambda aws"
+  ],
+  "implies": [
+   "Cloud"
+  ]
+ },
+ {
+  "name": "Azure",
+  "category": "technical",
+  "aliases": [
+   "microsoft azure"
+  ],
+  "implies": [
+   "Cloud"
+  ]
+ },
+ {
+  "name": "Google Cloud",
+  "category": "technical",
+  "aliases": [
+   "gcp",
+   "google cloud platform"
+  ],
+  "implies": [
+   "Cloud"
+  ]
+ },
+ {
+  "name": "Cloud",
+  "category": "technical",
+  "aliases": [
+   "cloud computing",
+   "informatique en nuage"
+  ],
+  "implies": []
+ },
+ {
+  "name": "DevOps",
+  "category": "technical",
+  "aliases": [],
+  "implies": []
+ },
+ {
+  "name": "Nginx",
+  "category": "technical",
+  "aliases": [],
+  "implies": []
+ },
+ {
+  "name": "RabbitMQ",
+  "category": "technical",
+  "aliases": [],
+  "implies": []
+ },
+ {
+  "name": "Kafka",
+  "category": "technical",
+  "aliases": [
+   "apache kafka"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Celery",
+  "category": "technical",
+  "aliases": [],
+  "implies": [
+   "Python"
+  ]
+ },
+ {
+  "name": "Pandas",
+  "category": "technical",
+  "aliases": [],
+  "implies": [
+   "Python"
+  ]
+ },
+ {
+  "name": "NumPy",
+  "category": "technical",
+  "aliases": [],
+  "implies": [
+   "Python"
+  ]
+ },
+ {
+  "name": "scikit-learn",
+  "category": "technical",
+  "aliases": [
+   "sklearn",
+   "scikit learn"
+  ],
+  "implies": [
+   "Python",
+   "Machine Learning"
+  ]
+ },
+ {
+  "name": "TensorFlow",
+  "category": "technical",
+  "aliases": [],
+  "implies": [
+   "Deep Learning",
+   "Python"
+  ]
+ },
+ {
+  "name": "Keras",
+  "category": "technical",
+  "aliases": [],
+  "implies": [
+   "Deep Learning"
+  ]
+ },
+ {
+  "name": "PyTorch",
+  "category": "technical",
+  "aliases": [
+   "torch"
+  ],
+  "implies": [
+   "Deep Learning",
+   "Python"
+  ]
+ },
+ {
+  "name": "Machine Learning",
+  "category": "technical",
+  "aliases": [
+   "apprentissage automatique",
+   "ml",
+   "apprentissage machine"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Deep Learning",
+  "category": "technical",
+  "aliases": [
+   "apprentissage profond",
+   "réseaux de neurones",
+   "neural networks"
+  ],
+  "implies": [
+   "Machine Learning"
+  ]
+ },
+ {
+  "name": "NLP",
+  "category": "technical",
+  "aliases": [
+   "traitement du langage naturel",
+   "natural language processing",
+   "tal"
+  ],
+  "implies": [
+   "Machine Learning"
+  ]
+ },
+ {
+  "name": "Computer Vision",
+  "category": "technical",
+  "aliases": [
+   "vision par ordinateur",
+   "opencv"
+  ],
+  "implies": [
+   "Deep Learning"
+  ]
+ },
+ {
+  "name": "LLM",
+  "category": "technical",
+  "aliases": [
+   "large language models",
+   "grands modèles de langage",
+   "genai",
+   "ia générative",
+   "generative ai"
+  ],
+  "implies": [
+   "NLP"
+  ]
+ },
+ {
+  "name": "Hugging Face",
+  "category": "technical",
+  "aliases": [
+   "huggingface",
+   "transformers"
+  ],
+  "implies": [
+   "NLP"
+  ]
+ },
+ {
+  "name": "LangChain",
+  "category": "technical",
+  "aliases": [],
+  "implies": [
+   "LLM"
+  ]
+ },
+ {
+  "name": "spaCy",
+  "category": "technical",
+  "aliases": [],
+  "implies": [
+   "NLP"
+  ]
+ },
+ {
+  "name": "Data Science",
+  "category": "technical",
+  "aliases": [
+   "science des données"
+  ],
+  "implies": [
+   "Statistiques"
+  ]
+ },
+ {
+  "name": "Data Analysis",
+  "category": "technical",
+  "aliases": [
+   "analyse de données",
+   "data analyst",
+   "analyse des données"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Data Engineering",
+  "category": "technical",
+  "aliases": [
+   "ingénierie des données",
+   "data engineer",
+   "etl",
+   "pipelines de données"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Big Data",
+  "category": "technical",
+  "aliases": [],
+  "implies": []
+ },
+ {
+  "name": "Apache Spark",
+  "category": "technical",
+  "aliases": [
+   "spark",
+   "pyspark"
+  ],
+  "implies": [
+   "Big Data"
+  ]
+ },
+ {
+  "name": "Hadoop",
+  "category": "technical",
+  "aliases": [
+   "hdfs",
+   "hive"
+  ],
+  "implies": [
+   "Big Data"
+  ]
+ },
+ {
+  "name": "Airflow",
+  "category": "technical",
+  "aliases": [
+   "apache airflow"
+  ],
+  "implies": [
+   "Data Engineering"
+  ]
+ },
+ {
+  "name": "dbt",
+  "category": "technical",
+  "aliases": [],
+  "implies": [
+   "SQL",
+   "Data Engineering"
+  ]
+ },
+ {
+  "name": "Power BI",
+  "category": "technical",
+  "aliases": [
+   "powerbi",
+   "power bi desktop"
+  ],
+  "implies": [
+   "Data Visualization"
+  ]
+ },
+ {
+  "name": "Tableau",
+  "category": "technical",
+  "aliases": [],
+  "implies": [
+   "Data Visualization"
+  ]
+ },
+ {
+  "name": "Looker",
+  "category": "technical",
+  "aliases": [
+   "looker studio"
+  ],
+  "implies": [
+   "Data Visualization"
+  ]
+ },
+ {
+  "name": "Data Visualization",
+  "category": "technical",
+  "aliases": [
+   "dataviz",
+   "visualisation de données",
+   "data visualisation"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Statistiques",
+  "category": "technical",
+  "aliases": [
+   "statistics",
+   "statistique",
+   "statistical analysis",
+   "analyse statistique"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Excel",
+  "category": "technical",
+  "aliases": [
+   "microsoft excel",
+   "ms excel",
+   "vba",
+   "tableaux croisés dynamiques",
+   "pivot tables"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Jupyter",
+  "category": "technical",
+  "aliases": [
+   "jupyter notebook"
+  ],
+  "implies": [
+   "Python"
+  ]
+ },
+ {
+  "name": "Selenium",
+  "category": "technical",
+  "aliases": [],
+  "implies": [
+   "Test automation"
+  ]
+ },
+ {
+  "name": "Cypress",
+  "category": "technical",
+  "aliases": [],
+  "implies": [
+   "Test automation"
+  ]
+ },
+ {
+  "name": "Playwright",
+  "category": "technical",
+  "aliases": [],
+  "implies": [
+   "Test automation"
+  ]
+ },
+ {
+  "name": "Test automation",
+  "category": "technical",
+  "aliases": [
+   "tests automatisés",
+   "automatisation des tests",
+   "test automatisé"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Unit testing",
+  "category": "technical",
+  "aliases": [
+   "tests unitaires",
+   "unit tests",
+   "pytest",
+   "junit",
+   "jest"
+  ],
+  "implies": []
+ },
+ {
+  "name": "QA",
+  "category": "technical",
+  "aliases": [
+   "assurance qualité",
+   "quality assurance",
+   "tests logiciels",
+   "software testing"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Cybersecurity",
+  "category": "technical",
+  "aliases": [
+   "cybersécurité",
+   "sécurité informatique",
+   "sécurité des systèmes d'information",
+   "ssi",
+   "information security"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Pentest",
+  "category": "technical",
+  "aliases": [
+   "penetration testing",
+   "tests d'intrusion"
+  ],
+  "implies": [
+   "Cybersecurity"
+  ]
+ },
+ {
+  "name": "Networking",
+  "category": "technical",
+  "aliases": [
+   "réseaux",
+   "réseaux informatiques",
+   "tcp/ip",
+   "cisco",
+   "ccna"
+  ],
+  "implies": []
+ },
+ {
+  "name": "UML",
+  "category": "technical",
+  "aliases": [],
+  "implies": []
+ },
+ {
+  "name": "Merise",
+  "category": "technical",
+  "aliases": [],
+  "implies": []
+ },
+ {
+  "name": "Design Patterns",
+  "category": "technical",
+  "aliases": [
+   "patrons de conception"
+  ],
+  "implies": []
+ },
+ {
+  "name": "OOP",
+  "category": "technical",
+  "aliases": [
+   "poo",
+   "programmation orientée objet",
+   "object-oriented programming"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Agile",
+  "category": "technical",
+  "aliases": [
+   "méthodes agiles",
+   "méthodologie agile",
+   "agilité"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Scrum",
+  "category": "technical",
+  "aliases": [
+   "scrum master"
+  ],
+  "implies": [
+   "Agile"
+  ]
+ },
+ {
+  "name": "Kanban",
+  "category": "technical",
+  "aliases": [],
+  "implies": [
+   "Agile"
+  ]
+ },
+ {
+  "name": "Jira",
+  "category": "technical",
+  "aliases": [],
+  "implies": [
+   "Agile"
+  ]
+ },
+ {
+  "name": "Figma",
+  "category": "technical",
+  "aliases": [],
+  "implies": [
+   "UI Design"
+  ]
+ },
+ {
+  "name": "Adobe XD",
+  "category": "technical",
+  "aliases": [],
+  "implies": [
+   "UI Design"
+  ]
+ },
+ {
+  "name": "Sketch",
+  "category": "technical",
+  "aliases": [],
+  "implies": [
+   "UI Design"
+  ]
+ },
+ {
+  "name": "UI Design",
+  "category": "technical",
+  "aliases": [
+   "ui",
+   "interface utilisateur",
+   "user interface"
+  ],
+  "implies": []
+ },
+ {
+  "name": "UX Design",
+  "category": "technical",
+  "aliases": [
+   "ux",
+   "expérience utilisateur",
+   "user experience",
+   "ux research",
+   "recherche utilisateur"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Photoshop",
+  "category": "technical",
+  "aliases": [
+   "adobe photoshop"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Illustrator",
+  "category": "technical",
+  "aliases": [
+   "adobe illustrator"
+  ],
+  "implies": []
+ },
+ {
+  "name": "WordPress",
+  "category": "technical",
+  "aliases": [],
+  "implies": [
+   "PHP"
+  ]
+ },
+ {
+  "name": "SEO",
+  "category": "technical",
+  "aliases": [
+   "référencement naturel",
+   "search engine optimization"
+  ],
+  "implies": []
+ },
+ {
+  "name": "SAP",
+  "category": "technical",
+  "aliases": [
+   "sap erp",
+   "sap s/4hana"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Salesforce",
+  "category": "technical",
+  "aliases": [],
+  "implies": []
+ },
+ {
+  "name": "ERP",
+  "category": "technical",
+  "aliases": [
+   "progiciel de gestion intégré"
+  ],
+  "implies": []
+ },
+ {
+  "name": "CRM",
+  "category": "technical",
+  "aliases": [
+   "gestion de la relation client"
+  ],
+  "implies": []
+ },
+ {
+  "name": "AutoCAD",
+  "category": "technical",
+  "aliases": [],
+  "implies": []
+ },
+ {
+  "name": "SolidWorks",
+  "category": "technical",
+  "aliases": [],
+  "implies": []
+ },
+ {
+  "name": "CATIA",
+  "category": "technical",
+  "aliases": [],
+  "implies": []
+ },
+ {
+  "name": "Arduino",
+  "category": "technical",
+  "aliases": [],
+  "implies": []
+ },
+ {
+  "name": "Embedded Systems",
+  "category": "technical",
+  "aliases": [
+   "systèmes embarqués",
+   "embedded",
+   "électronique embarquée"
+  ],
+  "implies": []
+ },
+ {
+  "name": "IoT",
+  "category": "technical",
+  "aliases": [
+   "internet des objets",
+   "internet of things"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Blockchain",
+  "category": "technical",
+  "aliases": [],
+  "implies": []
+ },
+ {
+  "name": "Marketing digital",
+  "category": "technical",
+  "aliases": [
+   "digital marketing",
+   "marketing numérique",
+   "webmarketing",
+   "e-marketing"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Social Media",
+  "category": "technical",
+  "aliases": [
+   "réseaux sociaux",
+   "community management",
+   "community manager",
+   "social media marketing"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Google Ads",
+  "category": "technical",
+  "aliases": [
+   "adwords",
+   "sea"
+  ],
+  "implies": [
+   "Marketing digital"
+  ]
+ },
+ {
+  "name": "Google Analytics",
+  "category": "technical",
+  "aliases": [
+   "ga4"
+  ],
+  "implies": [
+   "Marketing digital"
+  ]
+ },
+ {
+  "name": "Content Marketing",
+  "category": "technical",
+  "aliases": [
+   "marketing de contenu",
+   "création de contenu"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Vente",
+  "category": "technical",
+  "aliases": [
+   "ventes",
+   "sales",
+   "techniques de vente",
+   "prospection commerciale"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Négociation",
+  "category": "technical",
+  "aliases": [
+   "negotiation",
+   "négociation commerciale"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Business Development",
+  "category": "technical",
+  "aliases": [
+   "développement commercial",
+   "business developer"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Service client",
+  "category": "technical",
+  "aliases": [
+   "customer service",
+   "relation client",
+   "customer success",
+   "support client"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Comptabilité",
+  "category": "technical",
+  "aliases": [
+   "accounting",
+   "comptabilité générale",
+   "comptable"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Finance",
+  "category": "technical",
+  "aliases": [
+   "finance d'entreprise",
+   "corporate finance",
+   "analyse financière",
+   "financial analysis"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Contrôle de gestion",
+  "category": "technical",
+  "aliases": [
+   "management control",
+   "controlling",
+   "contrôleur de gestion"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Audit",
+  "category": "technical",
+  "aliases": [
+   "audit financier",
+   "audit interne",
+   "internal audit"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Fiscalité",
+  "category": "technical",
+  "aliases": [
+   "taxation",
+   "fiscalité des entreprises",
+   "droit fiscal"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Ressources humaines",
+  "category": "technical",
+  "aliases": [
+   "rh",
+   "human resources",
+   "gestion des ressources humaines",
+   "grh"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Recrutement",
+  "category": "technical",
+  "aliases": [
+   "recruitment",
+   "talent acquisition",
+   "sourcing"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Paie",
+  "category": "technical",
+  "aliases": [
+   "payroll",
+   "gestion de la paie"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Supply Chain",
+  "category": "technical",
+  "aliases": [
+   "chaîne logistique",
+   "logistique",
+   "logistics"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Achats",
+  "category": "technical",
+  "aliases": [
+   "procurement",
+   "purchasing",
+   "acheteur"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Gestion de projet",
+  "category": "technical",
+  "aliases": [
+   "project management",
+   "chef de projet",
+   "pilotage de projet",
+   "gestion de projets"
+  ],
+  "implies": []
+ },
+ {
+  "name": "PMP",
+  "category": "technical",
+  "aliases": [],
+  "implies": [
+   "Gestion de projet"
+  ]
+ },
+ {
+  "name": "Lean",
+  "category": "technical",
+  "aliases": [
+   "lean management",
+   "lean six sigma",
+   "six sigma"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Juridique",
+  "category": "technical",
+  "aliases": [
+   "droit des affaires",
+   "droit du travail",
+   "juriste"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Rédaction",
+  "category": "technical",
+  "aliases": [
+   "rédaction web",
+   "copywriting",
+   "writing",
+   "rédaction de contenu"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Traduction",
+  "category": "technical",
+  "aliases": [
+   "translation"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Français",
+  "category": "language",
+  "aliases": [
+   "french",
+   "francais",
+   "langue française"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Anglais",
+  "category": "language",
+  "aliases": [
+   "english",
+   "langue anglaise"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Arabe",
+  "category": "language",
+  "aliases": [
+   "arabic",
+   "langue arabe"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Espagnol",
+  "category": "language",
+  "aliases": [
+   "spanish"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Allemand",
+  "category": "language",
+  "aliases": [
+   "german",
+   "deutsch"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Italien",
+  "category": "language",
+  "aliases": [
+   "italian"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Amazigh",
+  "category": "language",
+  "aliases": [
+   "tamazight",
+   "berbère"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Chinois",
+  "category": "language",
+  "aliases": [
+   "chinese",
+   "mandarin"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Communication",
+  "category": "soft",
+  "aliases": [
+   "communication orale",
+   "communication écrite",
+   "communication skills"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Travail en équipe",
+  "category": "soft",
+  "aliases": [
+   "teamwork",
+   "team player",
+   "esprit d'équipe",
+   "travail d'équipe"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Leadership",
+  "category": "soft",
+  "aliases": [],
+  "implies": []
+ },
+ {
+  "name": "Résolution de problèmes",
+  "category": "soft",
+  "aliases": [
+   "problem solving",
+   "problem-solving",
+   "résolution des problèmes"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Autonomie",
+  "category": "soft",
+  "aliases": [
+   "autonomous",
+   "autonome",
+   "self-starter"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Rigueur",
+  "category": "soft",
+  "aliases": [
+   "rigoureux",
+   "rigoureuse",
+   "attention to detail",
+   "sens du détail"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Esprit d'analyse",
+  "category": "soft",
+  "aliases": [
+   "analytical skills",
+   "esprit analytique",
+   "capacité d'analyse",
+   "analytical thinking"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Adaptabilité",
+  "category": "soft",
+  "aliases": [
+   "adaptability",
+   "flexibilité",
+   "flexibility"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Gestion du temps",
+  "category": "soft",
+  "aliases": [
+   "time management",
+   "gestion des priorités"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Créativité",
+  "category": "soft",
+  "aliases": [
+   "creativity",
+   "créatif"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Esprit critique",
+  "category": "soft",
+  "aliases": [
+   "critical thinking"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Prise de parole",
+  "category": "soft",
+  "aliases": [
+   "public speaking",
+   "présentation orale"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Management d'équipe",
+  "category": "managerial",
+  "aliases": [
+   "team management",
+   "encadrement d'équipe",
+   "gestion d'équipe",
+   "people management",
+   "manager une équipe"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Gestion budgétaire",
+  "category": "managerial",
+  "aliases": [
+   "budget management",
+   "gestion de budget"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Stratégie",
+  "category": "managerial",
+  "aliases": [
+   "strategy",
+   "stratégie d'entreprise",
+   "business strategy"
+  ],
+  "implies": []
+ },
+ {
+  "name": "Conduite du changement",
+  "category": "managerial",
+  "aliases": [
+   "change management"
+  ],
+  "implies": []
+ }
+]

@@ -1,0 +1,45 @@
+@import "@fontsource-variable/schibsted-grotesk";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Blanc froid, encre bleu-nuit, bleu Majorelle, safran */
+    --background: 228 33% 98%;     /* #F8F9FC */
+    --foreground: 230 30% 13%;     /* #171B2C */
+    --card: 0 0% 100%;
+    --card-foreground: 230 30% 13%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 230 30% 13%;
+    --primary: 232 59% 49%;        /* #3446C8 Majorelle */
+    --primary-foreground: 0 0% 100%;
+    --secondary: 230 40% 95%;
+    --secondary-foreground: 232 45% 30%;
+    --muted: 228 25% 94%;
+    --muted-foreground: 229 12% 42%;
+    --accent: 230 45% 95%;
+    --accent-foreground: 232 59% 40%;
+    --destructive: 4 60% 50%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 228 22% 88%;
+    --input: 228 22% 84%;
+    --ring: 232 59% 49%;
+    --radius: 0.5rem;
+    --saffron: 41 88% 57%;         /* #F2B632 */
+    --strong: 153 63% 32%;         /* #1E8556 */
+    --medium: 33 82% 46%;          /* #D57F15 */
+    --weak: 4 58% 50%;             /* #CA4038 */
+  }
+
+  * { @apply border-border; }
+  html { -webkit-font-smoothing: antialiased; }
+  body { @apply bg-background text-foreground font-sans; font-feature-settings: "ss01"; }
+  h1, h2, h3 { letter-spacing: -0.015em; text-wrap: balance; }
+  .tabular { font-variant-numeric: tabular-nums; }
+  :focus-visible { outline: 2px solid hsl(var(--ring)); outline-offset: 2px; }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+  }
+}
